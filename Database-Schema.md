@@ -19,6 +19,7 @@
 | ```event_date``` | date time object | not null |
 | ```event_planet``` | string | not null |
 | ```event_picture_url``` | string | not null |
+| ```category_id``` | integer | not null, foreign key (```models.Category```) |
 
 
 ## ```registered_events```
@@ -28,12 +29,15 @@
 | ```event_id``` | integer | not null, foreign key (```models.Event```) |
 | ```user_id``` | integer | not null, foreign key (```models.User```) |
 
-## ```table```
+## ```bookmarked_events```
 | Column Name | Data Types | Details | 
 | ----------- |:----------:| -------:|
 | ```id``` | integer | not null, primary key |
+| ```event_id``` | integer | not null, foreign key (```models.Event```) |
+| ```user_id``` | integer | not null, foreign key (```models.User```) |
 
-## ```table```
+## ```categories```
 | Column Name | Data Types | Details | 
 | ----------- |:----------:| -------:|
-| ```id``` | integer | not null, primary key | 
+| ```id``` | integer | not null, primary key |
+| ```type``` | string | not null |
