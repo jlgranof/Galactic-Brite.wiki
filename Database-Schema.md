@@ -21,20 +21,13 @@
 | ```event_picture_url``` | string | not null |
 | ```category_id``` | integer | not null, foreign key (```models.Category```) |
 
-
-## ```registered_events```
-| Column Name | Data Types | Details | 
-| ----------- |:----------:| -------:|
-| ```id``` | integer | not null, primary key |
-| ```event_id``` | integer | not null, foreign key (```models.Event```) |
-| ```user_id``` | integer | not null, foreign key (```models.User```) |
-
 ## ```bookmarked_events```
 | Column Name | Data Types | Details | 
 | ----------- |:----------:| -------:|
 | ```id``` | integer | not null, primary key |
 | ```event_id``` | integer | not null, foreign key (```models.Event```) |
 | ```user_id``` | integer | not null, foreign key (```models.User```) |
+| ```is_registered``` | boolean | not null, default=False |
 
 ## ```categories```
 | Column Name | Data Types | Details | 
